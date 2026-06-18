@@ -1,0 +1,11 @@
+{
+    "opacity": 0.8,
+    "font_size": 16,
+    "font_color": "#FFFFFF",
+    "bg_color": "#000000",
+    "x": 7,
+    "y": 15,
+    "click_through": false,
+    "up_color": "#00FF00",
+    "down_color": "#FF0000"
+}
